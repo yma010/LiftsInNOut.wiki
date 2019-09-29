@@ -56,8 +56,6 @@ ___
 | created_at    | datetime      | not null |
 | updated_at    | datetime      | not null |
 
-## Comment
-
 
 ## Messages
 | column name   | data type     | details  |
