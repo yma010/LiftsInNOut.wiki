@@ -56,12 +56,15 @@ ___
 | created_at    | datetime      | not null |
 | updated_at    | datetime      | not null |
 
+## Comment
+
 
 ## Messages
 | column name   | data type     | details  |
 | ------------- |:-------------:| --------:|
 | id            | integer       | not null, primary_key|
 | user_id       | integer       | not null, foreign_key|
+| host_id       | integer       | not null, foreign_key|
 | body          | text          | not null |
 | created_at    | datetime      | not null |
 | updated_at    | datetime      | not null |
