@@ -38,8 +38,7 @@ ____
 * Reviews can be viewed on the Listings page.
 * Users can review other users.
 
-# Bonus
-## 8. Messages - 1 day
+# 8. Messages - 1 day
 * Users can message the host of their bookings and vice versa.
 
 ## 9. User Profiles - 1 days
