@@ -1,27 +1,29 @@
 # Frontend Routes
 Our components are organized as follows:
 * Root
-* * App
-* * * Nav Bar
-* * * (Main Components)
-* * * Footer
+  * App
+    * Nav Bar
+    * (Main Components)
+    * Footer
 * ```/```
-* * Splash Page
+  * Splash Page
 *  ```/login```
-* * ```Session Form```
+  * ```Session Form```
 * ```/signup```
-* * ```Session Form```
+  * ```Session Form```
 * ```/listings```
-* * ```Listing Component```
-* * ```Map Component```
+  * ```Listing Component```
+  * ```Map Component```
 * ```/listings/new```
-* * Listingsform
+  * Listingsform
 * ```/listings/new/:id```
-* * ```Listing Component```
-* * * ```Listing Index```
-* * * ```Reviews Component```
+  * ```Listing Component```
+    * ```Listing Index```
+    * ```Reviews Component```
 * ```/bookings/new/```
-* * ```Booking component```
-* ```/bookings/n```
+  * ```Booking component```
+  * ```Booking form```
+* ```/bookings/```
+  * ```Bookings component```
 
 
