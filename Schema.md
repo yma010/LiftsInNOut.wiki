@@ -70,8 +70,8 @@ ___
 | created_at    | datetime      | not null |
 | updated_at    | datetime      | not null |
 
-*```user_id``` references ```users```
-*```listing_id``` references ```listings```
+* ```user_id``` references ```users```
+* ```listing_id``` references ```listings```
 * Index on ```user_id```
 * Index on ```listing_id```
 
@@ -85,8 +85,8 @@ ___
 | created_at    | datetime      | not null |
 | updated_at    | datetime      | not null |
 
-*```user_id``` references ```users```
-*```host_id``` references ```users```
+* ```user_id``` references ```users```
+* ```host_id``` references ```users```
 * Index on ```user_id```
 * Index on ```host_id```
 
