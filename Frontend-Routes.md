@@ -8,7 +8,7 @@ Our components are organized as follows:
 * ```/```
   * Splash Page
 *  ```/login```
-  * ```Session Form```
+   * ```Session Form```
 * ```/signup```
   * ```Session Form```
 * ```/listings```
@@ -16,14 +16,16 @@ Our components are organized as follows:
   * ```Map Component```
 * ```/listings/new```
   * Listingsform
-* ```/listings/new/:id```
+* ```/listings/:id```
   * ```Listing Component```
     * ```Listing Index```
     * ```Reviews Component```
 * ```/bookings/new/```
   * ```Booking component```
   * ```Booking form```
-* ```/bookings/```
+* ```/bookings/:userId/```
+  * ```Bookings component```
+* ```/bookings/:ListingId/```
   * ```Bookings component```
 
 
