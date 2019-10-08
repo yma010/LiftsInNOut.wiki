@@ -133,12 +133,8 @@
         },
   },
   errors: {
-    login: ["Please enter a valid email"],
-    password_blank: ["Please enter a password"],
-    password_min: ["Please enter a password of at least 6 characters"],
-    password_incorrect: ["Incorrect password"],
-    email_invalid: ["Email must be a valid address"],
-    email_incorrect: ["There is no account associated with this email"]
+    sessionErrors: ["Invalid login information"],
+    formErrors: ["Date cannot be blank"]
   },
   session: { 
      currentUserId: 1
