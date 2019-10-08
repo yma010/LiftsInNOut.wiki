@@ -23,9 +23,9 @@ Our components are organized as follows:
 * ```/bookings/new/```
   * ```Booking component```
   * ```Booking form```
-* ```/bookings/:userId/```
+* ```/users/:userId/bookings/```
   * ```Bookings component```
-* ```/bookings/:ListingId/```
+* ```/listings/:ListingId/bookings/```
   * ```Bookings component```
 
 
