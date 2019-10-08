@@ -13,11 +13,12 @@
 ### ```listings```
 * ```GET /api/listings``` - Returns a list of listings
 * ```GET /api/listings/:id``` - Returns a specific listing
-* ```GET /api/listings/:listing_id/bookings``` - Returns all current and past bookings for a specific listing
 * ```POST /api/listings```- Creates a new listing
 * ```PATCH /api/listing/:id``` - Edits an existing listing
 * ```DELETE /api/listing/:id```- Removes an existing listing
 ### `bookings`
+* ```GET /api/users/:user_id/bookings``` - Returns all current and past bookings for a specific user
+* ```GET /api/listings/:listing_id/bookings``` - Returns all current and past bookings for a specific listing
 * ```GET /api/bookings/:id``` - Returns a specific booking detail
 * ```PATCH /api/bookings/:id``` - Update an existing booking
 * ```DELETE /api/bookings/:id``` - Cancel current/active booking
