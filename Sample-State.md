@@ -140,9 +140,9 @@
     email_invalid: ["Email must be a valid address"],
     email_incorrect: ["There is no account associated with this email"]
   },
-  session: (
-    { currentUserId: 1}
-  )
+  session: { 
+     currentUserId: 1
+  }
 }
 
 ```
